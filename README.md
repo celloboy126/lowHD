@@ -1,5 +1,11 @@
 # lowHD + D2R QoL
 
+## December 9 update
+
+Multigate 0.18.17 fixes cold follower joins with empty game-name/password fields, improves background BO waypoint travel and help-panel join retries, and sends mass waypoint travel once. It also improves capture sharing and automatic tomb recognition and removes the experimental far-tele hotkey.
+
+The mod release includes [d2r_downscale.py](https://github.com/celloboy126/lowHD/blob/main/d2r_downscale.py), a texture-downscaling utility with additional experimental functions. Review notes are included directly in the file; those notes do not change its behavior. Keep backups and review the options before processing a mod. The lightweight MPQ Converter remains included; lowHDpartial has demonstrated improved performance in true MPQ form in the author's testing.
+
 
 Diablo II: Resurrected mods by **celloboy126** on jsp, Nexus Mods and Traderie.
 
@@ -19,15 +25,15 @@ Scouting builds on recent groundbreaking work by Balance/taste12 on Inven on the
 
 ## Download the mods
 
-**Last updated: December 6, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
+**Last updated: December 9, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
 
 | Download | Purpose | Updated |
 | --- | --- | --- |
-| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDmain.zip) | Main performance variant | December 6, 2026 |
-| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDfiller.zip) | Filler accounts | December 6, 2026 |
-| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDmin.zip) | Minimal visuals | December 6, 2026 |
-| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/lowHDpartial.zip) | More retained game visuals | December 6, 2026 |
-| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/QoL.zip) | Original graphics with QoL improvements | December 6, 2026 |
+| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDmain.zip) | Main performance variant | December 6, 2026 |
+| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDfiller.zip) | Filler accounts | December 6, 2026 |
+| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDmin.zip) | Minimal visuals | December 6, 2026 |
+| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDpartial.zip) | More retained game visuals | December 6, 2026 |
+| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/QoL.zip) | Original graphics with QoL improvements | December 6, 2026 |
 
 Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.18.0 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
 
@@ -75,4 +81,4 @@ Original credits inside the packages are retained. Inspired by Gimli's TinyMod, 
 
 The 0.17.0 launcher can copy missing extracted assets into **lowHDpartial only**. Install partial, extract game data using the launcher, then use **Copy extracted data into lowHDpartial** under lowHD / QoL mods. Existing files, zero-byte overrides and the partial build marker are preserved. Keep using `-mod lowHDpartial`. Expect substantial additional disk space; the confirmation shows the actual amount. Mod updates replace the expanded folder, so refresh extracted data and repeat the copy afterward.
 
-[Lightweight MPQ converter/editor](https://github.com/celloboy126/lowHD/releases/download/v2026.12.06/D2RMPQConverter.zip) · [Custom mod make/join guide](https://github.com/celloboy126/D2R-Multigate-Launcher/blob/HEAD/docs/CUSTOM-MOD-MAKE-JOIN.md)
+[Lightweight MPQ converter/editor](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/D2RMPQConverter.zip) · [Custom mod make/join guide](https://github.com/celloboy126/D2R-Multigate-Launcher/blob/HEAD/docs/CUSTOM-MOD-MAKE-JOIN.md)
