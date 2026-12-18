@@ -1,5 +1,9 @@
 # lowHD + D2R QoL
 
+## December 17 update
+
+Refreshed all five mod packages, with recognition fixes and lower rendering overhead in main, partial and QoL.
+
 ## December 9 update
 
 Multigate 0.18.17 fixes cold follower joins with empty game-name/password fields, improves background BO waypoint travel and help-panel join retries, and sends mass waypoint travel once. It also improves capture sharing and automatic tomb recognition and removes the experimental far-tele hotkey.
@@ -25,17 +29,17 @@ Scouting builds on recent groundbreaking work by Balance/taste12 on Inven on the
 
 ## Download the mods
 
-**Last updated: December 9, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
+**Last updated: December 17, 2026.** Open the **[latest mod release](https://github.com/celloboy126/lowHD/releases/latest)** and download a ZIP under **Assets**, or use these direct links:
 
 | Download | Purpose | Updated |
 | --- | --- | --- |
-| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDmain.zip) | Main performance variant | December 6, 2026 |
-| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDfiller.zip) | Filler accounts | December 6, 2026 |
-| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDmin.zip) | Minimal visuals | December 6, 2026 |
-| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/lowHDpartial.zip) | More retained game visuals | December 6, 2026 |
-| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/QoL.zip) | Original graphics with QoL improvements | December 6, 2026 |
+| [lowHDmain.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/lowHDmain.zip) | Main performance variant | December 17, 2026 |
+| [lowHDfiller.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/lowHDfiller.zip) | Filler accounts | December 17, 2026 |
+| [lowHDmin.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/lowHDmin.zip) | Minimal visuals | December 17, 2026 |
+| [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/lowHDpartial.zip) | More retained game visuals | December 17, 2026 |
+| [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/QoL.zip) | Original graphics with QoL improvements | December 17, 2026 |
 
-Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.18.0 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
+Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.18.18 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
 
 ## November 12 refresh
 
@@ -43,7 +47,7 @@ lowHDpartial ships nine empty cinematic video files and seven empty companion au
 
 ## Visual badges and this refresh
 
-All five variants include discreet gold screen/panel badges and paired rectangular player-count markers for the launcher's visual recognition and parking. Older/unmodified setups retain the launcher's legacy recognition fallbacks. Restart D2R after updating to reload cached layouts and textures.
+All five variants include HUD/panel recognition markers and paired rectangular player-count markers. Main, partial and QoL also include the current seed badges; filler and min intentionally omit them. Restart D2R after updating to reload cached layouts and textures.
 
 Main includes conservative 128×128 native-mip hair-control textures. Filler now uses the same HUD transparency as main, exposing the existing count markers. The launcher still performs screen-based recognition without game-memory access or injection.
 
@@ -81,4 +85,4 @@ Original credits inside the packages are retained. Inspired by Gimli's TinyMod, 
 
 The 0.17.0 launcher can copy missing extracted assets into **lowHDpartial only**. Install partial, extract game data using the launcher, then use **Copy extracted data into lowHDpartial** under lowHD / QoL mods. Existing files, zero-byte overrides and the partial build marker are preserved. Keep using `-mod lowHDpartial`. Expect substantial additional disk space; the confirmation shows the actual amount. Mod updates replace the expanded folder, so refresh extracted data and repeat the copy afterward.
 
-[Lightweight MPQ converter/editor](https://github.com/celloboy126/lowHD/releases/download/v2026.12.09/D2RMPQConverter.zip) · [Custom mod make/join guide](https://github.com/celloboy126/D2R-Multigate-Launcher/blob/HEAD/docs/CUSTOM-MOD-MAKE-JOIN.md)
+[Lightweight MPQ converter/editor](https://github.com/celloboy126/lowHD/releases/download/v2026.12.17/D2RMPQConverter.zip) · [Custom mod make/join guide](https://github.com/celloboy126/D2R-Multigate-Launcher/blob/HEAD/docs/CUSTOM-MOD-MAKE-JOIN.md)
