@@ -1,5 +1,7 @@
 # lowHD / QoL 및 D2R Multigate Launcher 한국어 안내
 
+**인벤의 Balance/taste12 님께 진심으로 감사드립니다.** 그분의 혁신적인 작업과 천재적인 창의력 덕분에 이 모든 것이 가능했습니다. 우리 모두 AI를 활용해 셰이더 바이너리를 수정하고, 기능을 실험하고 다듬습니다. 하지만 최초의 아이디어는 사람에게서 나와야 했고, 그 아이디어를 떠올린 분이 바로 Balance 님입니다.
+
 ## 2026년 12월 31일 · Multigate 0.19.0 및 모드 5종
 
 [모드 다운로드](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [Multigate](https://github.com/celloboy126/D2R-Multigate-Launcher) · [내비게이션 해제 안내](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md)
