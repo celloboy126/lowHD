@@ -1,5 +1,7 @@
 # lowHD + D2R QoL
 
+**A huge thank-you to Balance/taste12 on Inven.** His revolutionary work and creative genius made this possible. We all use AI to modify shader binaries, test ideas, and fine-tune how things work. The original idea had to come from a human, and that spark came from Balance.
+
 ## December 31, 2026 · lowHD and QoL
 
 [Get the five ZIPs](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [Cleanup instructions](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md) · [Multigate](https://github.com/celloboy126/D2R-Multigate-Launcher)
