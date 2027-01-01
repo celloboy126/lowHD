@@ -2,7 +2,7 @@
 
 ## 2026년 12월 31일 · Multigate 0.19.0 및 모드 5종
 
-[모드 다운로드](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [런처 다운로드](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/tag/v0.19.0) · [내비게이션 해제 안내](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md)
+[모드 다운로드](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [Multigate](https://github.com/celloboy126/D2R-Multigate-Launcher) · [내비게이션 해제 안내](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md)
 
 **어떤 모드를 쓰든 인원 채우기 전용 계정은 게임 설정에서 입장 시 자동 지도 열기를 끄고 지도를 닫아 두는 것이 좋습니다.** 이동 지원 캐릭터는 중앙의 일반 자동 지도를 읽을 수 있도록 밝기를 조절하세요.
 
@@ -56,7 +56,7 @@ Multigate 0.18.0과 최신 lowHD/QoL 모드가 함께 배포됩니다. 방 만�
 업데이트된 모드와 `-txt`에서 웨이포인트 범위·시야 조건을 만족하면 전리품 필터 단축키로 불길의 강 방향 이동이 가능합니다. 모든 계정의 게임 내 키 설정을 일치시키세요. 퀘스트 패널의 깔끔한 나가기 기능은 설정된 퀘스트 키(런처 기본 Y)를 사용합니다.
 
 **제작: celloboy126**  
-[lowHD / QoL 모드 다운로드](https://github.com/celloboy126/lowHD/releases/latest) · [Multigate Launcher 다운로드](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest)
+[lowHD / QoL 모드 다운로드](https://github.com/celloboy126/lowHD/releases/latest) · [Multigate Launcher](https://github.com/celloboy126/D2R-Multigate-Launcher)
 
 ## 어떤 모드를 쓰면 되나요?
 
