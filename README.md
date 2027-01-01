@@ -2,7 +2,7 @@
 
 ## December 31, 2026 · lowHD and QoL
 
-[Get the five ZIPs](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [Cleanup instructions](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md) · [Multigate 0.19.0](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/tag/v0.19.0)
+[Get the five ZIPs](https://github.com/celloboy126/lowHD/releases/tag/v2026.12.31) · [Cleanup instructions](https://github.com/celloboy126/lowHD/blob/main/CLEANUP.md) · [Multigate](https://github.com/celloboy126/D2R-Multigate-Launcher)
 
 Extract the folder named after the mod under D2R's mods folder and launch with `-mod lowHDpartial -txt`, substituting the exact package name. A correct example ends in `mods/lowHDpartial/lowHDpartial.mpq/modinfo.json`. Close the game and move an old customized installation aside before extracting. Mixing old overrides with new ones can restore removed effects or break the map. Check the release checksums before personal edits.
 
@@ -53,7 +53,7 @@ Scouting builds on recent groundbreaking work by Balance/taste12 on Inven on the
 | [lowHDpartial.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.31/lowHDpartial.zip) | More retained game visuals | December 31, 2026 |
 | [QoL.zip](https://github.com/celloboy126/lowHD/releases/download/v2026.12.31/QoL.zip) | Original graphics with QoL improvements | December 31, 2026 |
 
-Use these ZIP assets, **not GitHub's automatic source-code archives**. The [0.19.0 launcher](https://github.com/celloboy126/D2R-Multigate-Launcher/releases/latest) bundles the same verified mod contents and offers installation tools.
+Use these ZIP assets, **not GitHub's automatic source-code archives**. The [Multigate launcher](https://github.com/celloboy126/D2R-Multigate-Launcher) bundles the same verified mod contents and offers installation tools.
 
 ## November 12 refresh
 
